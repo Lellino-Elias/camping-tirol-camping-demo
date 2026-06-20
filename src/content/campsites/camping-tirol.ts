@@ -94,7 +94,7 @@ const campingTirol: CampsiteConfig = {
     heading: "Sichere dir deinen Platz in Tassenbach",
     headingEmphasis: "deinen Platz",
     intro:
-      "Anfragen und Reservierungen laufen über das Online-Formular (mind. 7 Tage vor Ankunft) — telefonisch sind keine Buchungen möglich.",
+      "Anfragen und Reservierungen laufen ausschließlich über das Online-Formular (7 Tage vor Ankunft) — telefonisch oder per Mail sind keine Buchungen möglich.",
     pricesArePlaceholder: false,
     priceNote:
       "ab-Preise je Stellplatz/Nacht (Preisliste 2025) — zzgl. € 6 pro Person (ab 15 J.), Kind 3–14 J. € 5,50, Strom 6 A € 3 und Kurtaxe € 2,60 pro Person/Nacht.",
