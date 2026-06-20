@@ -49,7 +49,7 @@ const campingTirol: CampsiteConfig = {
   hero: {
     aerial: {
       src: `${IMG}/gallery-fb1bf0b3aa.webp`,
-      alt: "Talblick aus dem Camping Lienzer Dolomiten: Hochpustertal mit Nadelwald und schneebedeckten Bergen im Hintergrund",
+      alt: "Talblick aus dem Camping Lienzer Dolomiten in Osttirol: Nadelwald und Bergpanorama im Hintergrund",
     },
   },
 
