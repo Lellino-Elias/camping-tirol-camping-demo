@@ -48,8 +48,8 @@ const campingTirol: CampsiteConfig = {
 
   hero: {
     aerial: {
-      src: `${IMG}/gallery-fb1bf0b3aa.webp`,
-      alt: "Talblick aus dem Camping Lienzer Dolomiten in Osttirol: Nadelwald und Bergpanorama im Hintergrund",
+      src: `${IMG}/gallery-c4e8ce6529.webp`,
+      alt: "Luftaufnahme des Camping Lienzer Dolomiten in Tassenbach: Stellplätze am Waldrand mit Talblick ins Hochpustertal",
     },
   },
 
@@ -87,7 +87,20 @@ const campingTirol: CampsiteConfig = {
     headingEmphasis: "Hochpustertal",
     intro: "Ein Blick über das Tal und die Lienzer Dolomiten rund um den Platz in Tassenbach.",
     tag: "Osttirol",
-    images: [],
+    images: [
+      {
+        src: `${IMG}/gallery-0e29fc00ac.webp`,
+        alt: "Wohnmobile auf den Stellplätzen des Camping Lienzer Dolomiten mit Bergkulisse im Hintergrund",
+      },
+      {
+        src: `${IMG}/gallery-e9de70648d.webp`,
+        alt: "Luftbild des Campingplatzes mit dem Empfangsgebäude, Wohnwagen und grüner Talwiese im Sommer",
+      },
+      {
+        src: `${IMG}/gallery-9e9d02e9c2.webp`,
+        alt: "Empfangsgebäude des Camping Lienzer Dolomiten mit blumengeschmückten Balkonen im Sommer",
+      },
+    ],
   },
 
   booking: {
