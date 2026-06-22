@@ -97,8 +97,8 @@ const campingTirol: CampsiteConfig = {
         alt: "Luftbild des Campingplatzes mit dem Empfangsgebäude, Wohnwagen und grüner Talwiese im Sommer",
       },
       {
-        src: `${IMG}/gallery-9e9d02e9c2.webp`,
-        alt: "Empfangsgebäude des Camping Lienzer Dolomiten mit blumengeschmückten Balkonen im Sommer",
+        src: `${IMG}/gallery-e340613f3f.webp`,
+        alt: "Vogelperspektive auf den Camping Lienzer Dolomiten in Tassenbach: Stellplätze, Wohnmobile und das Empfangsgebäude im Überblick bei goldenem Sommerlicht",
       },
     ],
   },
